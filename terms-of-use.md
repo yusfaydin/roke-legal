@@ -1,0 +1,1 @@
+ROKE. is not an assistant, it's a mirror. By using this app, you agree to be honest with yourself. The responsibility of backing up data belongs to the user; ROKE. cannot be held responsible for data loss in case of device change or app deletion. ROKE. uses a 'savage' tone to discipline you; by using the app, you accept this tone in advance.

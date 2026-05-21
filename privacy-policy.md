@@ -1,0 +1,1 @@
+ROKE. believes in privacy itself. No data you create within the app is sent to remote servers or cloud systems. All your data is stored locally on your device. Even we cannot see what you are aiming for. If you delete the app, your data is deleted as well. You have full control over your data.
